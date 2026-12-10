@@ -45,7 +45,7 @@ es:{
 "social.igDesc":"Trabajos y detr\u00e1s de escena","social.tkDesc":"Tips r\u00e1pidos y urgencias",
 "about.kick":"NOSOTROS","about.name":"Ing. Alejandro <span class=\"grad\">Casanova</span>","about.role":"Due\u00f1o & T\u00e9cnico Principal \u2014 20 A\u00f1os de Experiencia","about.desc":"Ingeniero en Sistemas con dos d\u00e9cadas en reparaci\u00f3n, mantenimiento y soporte. Fund\u00f3 HDD Tecnolog\u00eda Store en 2019 en Chile, para un servicio honesto, con garant\u00eda real y atenci\u00f3n personalizada. M\u00e1s de <b>1.435 trabajos realizados</b> en Santiago.","about.quote":"\u201cAtenci\u00f3n, servicio y soluci\u00f3n. Eso es lo que ofrezco. Nada menos.\u201d","about.cta1":"Hablar con Alejandro","about.cta2":"Ver rese\u00f1as Google",
 "about.badge1":"\u25CF Disponible hoy","about.badge2":"Taller \u00b7 \u00d1u\u00f1oa","about.cardRole":"Due\u00f1o y T\u00e9cnico Principal","about.s1":"a\u00f1os de experiencia","about.s2":"trabajos","about.s3":"\u00e9xito",
-"reviews.kick":"PRUEBA SOCIAL","reviews.title":"Lo que dicen <span class=\"grad\">mis clientes</span>","reviews.sub":"Google 5.0 verificado \u00b7 141 rese\u00f1as de 1.435 trabajos realizados. <a target=\"_blank\" rel=\"noopener\" href=\"https://www.google.com/maps/place/?q=place_id:ChIJC6Bso6XPYpYRk9egCQTftUE\">Ver todas en Google \u2192</a>","reviews.gbtn":"Ver en Google",
+"reviews.kick":"PRUEBA SOCIAL","reviews.title":"Lo que dicen <span class=\"grad\">mis clientes</span>","reviews.sub":"Google 5.0 verificado \u00b7 142 rese\u00f1as de 1.435 trabajos realizados. <a target=\"_blank\" rel=\"noopener\" href=\"https://search.google.com/local/reviews?placeid=ChIJC6Bso6XPYpYRk9egCQTftUE\">Ver todas en Google \u2192</a>","reviews.gbtn":"Ver reseñas en Google","reviews.ctaText":"¿Ya confiaste tu equipo? Súmate en Google.","reviews.ctaBtn":"Dejar reseña en Google →",
 "contact.kick":"CONTACTO","contact.title":"Hablemos de <span class=\"grad\">tu equipo</span>","contact.sub":"Coordinamos directamente por WhatsApp con Alejandro.",
 "contact.c1p":"Servicio t\u00e9cnico con garant\u00eda real y atenci\u00f3n personalizada.","contact.wa":"WhatsApp directo",
 "contact.c2h":"Servicios","contact.s1":"Reparaci\u00f3n de PCs","contact.s2":"Mantenimiento","contact.s3":"Contrato empresas","contact.s4":"Soporte T\u00e9cnico",
@@ -107,7 +107,7 @@ en:{
 "social.igDesc":"Jobs and behind the scenes","social.tkDesc":"Quick tips and emergencies",
 "about.kick":"ABOUT US","about.name":"Eng. Alejandro <span class=\"grad\">Casanova</span>","about.role":"Owner & Lead Technician \u2014 20 Years Experience","about.desc":"Systems Engineer with two decades in repair, maintenance and support. Founded HDD Tecnolog\u00eda Store in 2019 in Chile, for honest service with real warranty and personalized attention. Over <b>1,435 completed jobs</b> in Santiago.","about.quote":"\u201cCare, service and solution. That\u2019s what I offer. Nothing less.\u201d","about.cta1":"Talk to Alejandro","about.cta2":"View Google reviews",
 "about.badge1":"\u25CF Available today","about.badge2":"Workshop \u00b7 \u00d1u\u00f1oa","about.cardRole":"Owner & Lead Technician","about.s1":"years of experience","about.s2":"jobs","about.s3":"success",
-"reviews.kick":"SOCIAL PROOF","reviews.title":"What <span class=\"grad\">my clients</span> say","reviews.sub":"Verified Google 5.0 \u00b7 141 reviews from 1,435 completed jobs. <a target=\"_blank\" rel=\"noopener\" href=\"https://www.google.com/maps/place/?q=place_id:ChIJC6Bso6XPYpYRk9egCQTftUE\">View all on Google \u2192</a>","reviews.gbtn":"View on Google",
+"reviews.kick":"SOCIAL PROOF","reviews.title":"What <span class=\"grad\">my clients</span> say","reviews.sub":"Verified Google 5.0 \u00b7 142 reviews from 1,435 completed jobs. <a target=\"_blank\" rel=\"noopener\" href=\"https://search.google.com/local/reviews?placeid=ChIJC6Bso6XPYpYRk9egCQTftUE\">View all on Google \u2192</a>","reviews.gbtn":"See reviews on Google","reviews.ctaText":"Already trusted us with your device? Join us on Google.","reviews.ctaBtn":"Leave a review on Google →",
 "contact.kick":"CONTACT","contact.title":"Let\u2019s talk about <span class=\"grad\">your device</span>","contact.sub":"We coordinate directly via WhatsApp with Alejandro.",
 "contact.c1p":"Technical service with real warranty and personalized attention.","contact.wa":"Direct WhatsApp",
 "contact.c2h":"Services","contact.s1":"PC Repair","contact.s2":"Maintenance","contact.s3":"Business plan","contact.s4":"Technical Support",
@@ -151,7 +151,7 @@ function applyLang(l){
  try{window.dispatchEvent(new CustomEvent("hdd:lang",{detail:l}))}catch(e){}
  var typingWords=l==="en"?["real warranty","honest diagnosis","personalized service"]:["garant\u00eda real","diagn\u00f3stico honesto","atenci\u00f3n personalizada"];
  var typEl=$("#typing");if(typEl)typEl.setAttribute("data-words",typingWords.join("|"));
- document.title=l==="en"?"Computer Repair Service in Santiago | Notebooks & PCs \u2014 HDD Technology":"Servicio T\u00e9cnico Notebooks y PCs en \u00d1u\u00f1oa | HDD Tecnolog\u00eda Store";
+ document.title=l==="en"?"Computer & Cell Phone Repair in Santiago | HDD Technology Store":"Servicio T\u00e9cnico de Computaci\u00f3n y Celulares en \u00d1u\u00f1oa | HDD Tecnolog\u00eda Store";
 }
 function initLang(){applyLang(curLang);$$(".lang-btn").forEach(function(b){b.addEventListener("click",function(){applyLang(b.getAttribute("data-lang"))})})}
 if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",initLang)}else{initLang()}
@@ -189,9 +189,9 @@ else if(cur){cur.style.display="none"}
 /* Marquee duplicado */
 (function(){var m=$("#mq");if(m)m.textContent=m.textContent+m.textContent})();
 /* Reviews carousel activo: autoplay + swipe + loop (sin API key, datos locales) */
-(function(){var tr=$("#revTrack");if(!tr||!window.HDD_REVIEWS)return;var dots=$("#revDots"),count=$("#revCount"),prev=$("#revPrev"),next=$("#revNext"),box=$("#revBox"),gm=window.HDD_GMAPS||"#resenas";
+(function(){var tr=$("#revTrack");if(!tr||!window.HDD_REVIEWS)return;var dots=$("#revDots"),count=$("#revCount"),prev=$("#revPrev"),next=$("#revNext"),box=$("#revBox"),gm=window.HDD_GMAPS||"#resenas",reviewUrl=window.HDD_GOOGLE_REVIEW||gm;
 var slides=window.HDD_REVIEWS.map(function(r){return '<article class="rev"><div class="rev-stars">★★★★★</div><p>“'+esc(r.t)+'”</p><footer><span class="rev-av">'+esc(r.n.charAt(0))+'</span><span><b>'+esc(r.n)+'</b><small>'+esc(r.d)+'</small></span></footer></article>'}).join("");
-slides+='<article class="rev rev-cta"><div class="rev-stars">★★★★★</div><p>¿Ya confiaste tu equipo? Súmate en Google.</p><footer><a class="btn primary" target="_blank" rel="noopener" href="'+gm+'">Dejar reseña en Google →</a></footer></article>';
+slides+='<article class="rev rev-cta"><div class="rev-stars">★★★★★</div><p data-i18n="reviews.ctaText">¿Ya confiaste tu equipo? Súmate en Google.</p><footer><a class="btn primary" target="_blank" rel="noopener" href="'+reviewUrl+'" data-i18n="reviews.ctaBtn">Dejar reseña en Google →</a></footer></article>';
 tr.innerHTML=slides;var total=window.HDD_REVIEWS.length+1,idx=0,timer=null,DUR=4500;
 function paint(){tr.style.transform="translateX(-"+(idx*100)+"%)";var ds=dots.children;for(var i=0;i<ds.length;i++){ds[i].className=i===idx?"on":"";if(i===idx&&!reduced){var f=ds[i].querySelector("i");if(f){f.style.animation="none";void f.offsetWidth;f.style.animation=""}}}if(count)count.textContent=(idx+1)+" / "+total;tr.setAttribute("aria-live","polite")}
 function buildDots(){dots.innerHTML="";for(var i=0;i<total;i++){var d=document.createElement("button");d.setAttribute("aria-label","Ir a reseña "+(i+1));d.innerHTML="<i></i>";(function(k){d.addEventListener("click",function(){go(k);restart()})})(i);dots.appendChild(d)}}
@@ -218,9 +218,12 @@ document.addEventListener("click",function(e){
   else if(a.closest("#contacto"))label="whatsapp_footer";
   else if(a.closest(".svc,.sv2-rep,.sv2-dest"))label="whatsapp_service";
   window.dataLayer=window.dataLayer||[];
-  window.dataLayer.push({event:"whatsapp_click",contact_type:label,event_category:"contact",event_label:label});
+  var eventName=a.href.indexOf("56949468529")!==-1?"whatsapp_click_cel":"whatsapp_click";
+  window.dataLayer.push({event:eventName,contact_type:label,event_category:"contact",event_label:label});
   if(window.ADS_CONV_ID){window.dataLayer.push({event:"ads_conversion",send_to:window.ADS_CONV_ID,value:1,currency:"CLP"})}
 });
+/* Clics de llamada -> dataLayer */
+document.addEventListener("click",function(e){var a=e.target.closest('a[href^="tel:"]');if(!a)return;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:"call_click",contact_type:"telefono",event_category:"contact"})});
 /* Modales */
 function focusables(m){return $$('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])',m).filter(function(el){return el.offsetParent!==null})}
 function openM(id){var m=document.getElementById(id);if(!m)return;m._prev=document.activeElement;m.classList.add("open");m.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";var f=focusables(m);var first=f.filter(function(el){return /^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName)})[0]||f[0];if(first)setTimeout(function(){first.focus()},30)}

@@ -11,4 +11,5 @@ window.HDD_REVIEWS = [
   { n:"Giovanni Alexis", t:"Muy buen servicio. Le hicieron una limpieza completa a mi computador tipo torre y quedó como nuevo. Se nota la diferencia en el funcionamiento. Buena atención y excelente trabajo, 100% recomendados.", d:"Google · 5.0" }
 ];
 window.HDD_GMAPS = "https://www.google.com/maps/place/?q=place_id:ChIJC6Bso6XPYpYRk9egCQTftUE";
+window.HDD_GOOGLE_REVIEW = "https://search.google.com/local/writereview?placeid=ChIJC6Bso6XPYpYRk9egCQTftUE";
 window.HDD_WA = "56961991725";

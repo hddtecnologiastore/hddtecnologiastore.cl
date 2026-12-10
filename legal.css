@@ -1,0 +1,16 @@
+/* Estilos de la página legal y enlaces a términos */
+.terms-line { margin: 0 0 34px; text-align: right; }
+.terms-line a { font-size: 12px; color: var(--mut); text-decoration: underline; text-underline-offset: 3px; }
+.terms-line a:hover { color: var(--acc); }
+
+.legal-doc h2 { font-family: var(--d); font-size: 16px; line-height: 1.35; margin: 26px 0 8px; color: #fff; }
+.legal-doc h2:first-child { margin-top: 0; }
+.legal-doc p { color: #c3d0e8; margin-bottom: 10px; }
+.legal-doc a { color: var(--acc); }
+.legal-doc { scroll-margin-top: 92px; }
+.legal-toc { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 13px; }
+.legal-toc a { color: var(--acc); font-weight: 700; text-decoration: none; }
+.legal-toc a:hover { text-decoration: underline; }
+.legal-toc span { color: var(--dim); }
+.doc-title { font-family: var(--d); font-size: 20px; line-height: 1.3; margin: 0 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); color: #fff; }
+.legal-doc + .legal-doc { margin-top: 28px; }
